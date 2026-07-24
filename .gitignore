@@ -4,12 +4,14 @@
 /node_modules
 /.pnp
 .pnp.js
+/build
 
 # testing
 /coverage
 
-/src
-/public
+# /src
+# /public
+
 
 
 # misc

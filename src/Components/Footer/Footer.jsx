@@ -1,82 +1,79 @@
-import { ListGroup } from "react-bootstrap";
-import "./Footer.css";
+import React from 'react';
+import { Link } from 'react-router-dom';
 
-const Footer = () => {
+export const Footer = () => {
   return (
-    <>
-      <br />
-      <br />
-      <footer
-        className=" text-white text-center container-fluid"
-        color="white"
-        style={{backgroundColor:"#320021"}}
-      >
-        <ListGroup horizontal className="row">
-          <ListGroup.Item className="text-center text-white text-center col-lg-6 col-sm-12" style={{backgroundColor:"#320021"}}>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3200.838940873883!2d-56.69257108477523!3d-36.65432507636041!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959c6e82214c66c5%3A0x2f40ea8f875d04a9!2sPosada%20De%20Mar%20Siguiendo%20La%20Luna!5e0!3m2!1ses!2sar!4v1654727542463!5m2!1ses!2sar"
-              allowfullscreen=""
-              loading="lazy"
-              className="embed-responsive-item rounded"
-            />
-          </ListGroup.Item>
-          <ListGroup className="ListGroup col-lg-6 col-sm-12">
-            <ListGroup.Item className="text-center text-white text-center col-lg-6 col-sm-12" style={{backgroundColor:"#320021"}}>
-              <a
-                href="https://goo.gl/maps/H5UFCgZAfpBUuGyG8"
-                target="__blank"
-                className="text-decoration-none"
-                color="white"
-                textDecoration="inherit"
-                style={{ textDecoration: 'none', color:'white'}}
-              >
-                <i className="fas fa-map-marker-alt"></i> Santa fe 891, La
-                Lucila del Mar, Buenos Aires
-              </a>
-            </ListGroup.Item>
-            <ListGroup.Item className="text-center text-white text-center col-lg-6 col-sm-12" style={{backgroundColor:"#320021"}}>
-              <a href="https://api.whatsapp.com/send?phone=+5491156536531"
-              style={{ textDecoration: 'none', color:'white'}}>
-               <i class="fab fa-whatsapp"></i> (+54) 01156536531
-              </a>
-            </ListGroup.Item>
-            <ListGroup.Item className="text-center text-white text-center col-lg-6 col-sm-12" style={{backgroundColor:"#320021"}}>
-              <a
-                href="mailto:slaluna_lucila@yahoo.com"
-                target="__blank"
-                style={{ textDecoration: 'none', color:'white'}}
-              >
-                <i class="fas fa-at"></i> slaluna_lucila@yahoo.com
-              </a>
-            </ListGroup.Item>
-
-            <ListGroup.Item className="text-center text-white text-center col-lg-6 col-sm-12" style={{backgroundColor:"#320021"}}>
-              <a href="https://www.instagram.com/slaluna.lucila/"
-              target="_blank"
-              style={{ textDecoration: 'none', color:'white'}}>
-            <i class="fab fa-instagram fa-2x"></i>
-            </a>
-            <span>   </span>
-            <a href="https://www.facebook.com/Posada-de-mar-siguiendo-la-luna-1416900111952653"
-              target="_blank">
-            <i class="fab fa-facebook fa-2x"
-            style={{ textDecoration: 'none', color:'white'}}></i>
-            
-            </a>
-            </ListGroup.Item>
-          </ListGroup>
-          
-        </ListGroup>
-
-        <div className="text-center text-white" style={{backgroundColor:"#320021"}}>
-          <a href="https://api.whatsapp.com/send?phone=+5491153796531" target="_blank"  style={{ textDecoration: 'none', color:'white'}}>
-            <span>&copy; 2021 The Division Code   </span>
-            <i class="fab fa-whatsapp fa-1x"></i>
-          </a>
+    <footer className="bg-gray-900 text-gray-300 py-16 px-4 border-t border-gray-800">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+        
+        {/* Columna 1: Marca y descripción */}
+        <div>
+          <h3 className="text-2xl font-serif font-bold text-white mb-4 tracking-wide">
+            Siguiendo la Luna
+          </h3>
+          <p className="text-sm text-gray-400 leading-relaxed font-light mb-6 pr-4">
+            Posada de mar en El Pinar de La Lucila. Un refugio pensado como una gran casa familiar para descansar y reconectar con la naturaleza.
+          </p>
         </div>
-      </footer>
-    </>
+
+        {/* Columna 2: Enlaces Rápidos */}
+        <div>
+          <h4 className="text-sm font-semibold uppercase tracking-wider text-white mb-5">
+            Navegación
+          </h4>
+          <ul className="space-y-3">
+            <li>
+              <Link to="/" className="text-sm text-gray-400 hover:text-emerald-400 transition-colors">
+                Inicio
+              </Link>
+            </li>
+            <li>
+              <Link to="/complejo" className="text-sm text-gray-400 hover:text-emerald-400 transition-colors">
+                El Complejo
+              </Link>
+            </li>
+            <li>
+              <Link to="/nosotros" className="text-sm text-gray-400 hover:text-emerald-400 transition-colors">
+                Nuestra Historia
+              </Link>
+            </li>
+            <li>
+              <Link to="/recomendaciones" className="text-sm text-gray-400 hover:text-emerald-400 transition-colors">
+                Recomendaciones
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+        {/* Columna 3: Ubicación y Contacto */}
+        <div>
+          <h4 className="text-sm font-semibold uppercase tracking-wider text-white mb-5">
+            Contacto
+          </h4>
+          <div className="space-y-3 font-light text-sm text-gray-400">
+            <p className="flex items-start gap-3">
+              <svg className="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>Santa Fe 891<br/>La Lucila del Mar, Buenos Aires</span>
+            </p>
+            <p className="flex items-center gap-3">
+              <svg className="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <span className="font-medium text-emerald-100">(+54) 011 5653-6531</span>
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      {/* Barra de Copyright */}
+      <div className="max-w-7xl mx-auto border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500 font-light">
+        <p>© {new Date().getFullYear()} Posada Siguiendo la Luna. Todos los derechos reservados.</p>
+        <p>Diseñada y desarrollada por <a href="www.divisioncode.net.ar">The Division Code </a> </p>
+      </div>
+    </footer>
   );
 };
-
-export default Footer;

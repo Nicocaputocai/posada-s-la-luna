@@ -1,97 +1,94 @@
-import logo from "./assets/logo3.jpg";
-import {Helmet} from "react-helmet"
-import FloatingWhatsApp from "react-floating-whatsapp";
-import { Container } from "react-bootstrap";
-const Recomendations = () => {
-  return (
-    <Container>
-                           <Helmet>
-      <title>Recomendaciones - Siguendo la Luna</title>
-      <meta name="description" content="Recomendaciones turísticas de las cercanías de la Posada de Mar - Siguiendo la Luna"/>
-    </Helmet>
-      <h2
-        style={{
-          textAlign: "center",
-          fontFamily: "Dancing Script",
-          fontSize: "2.5rem",
-        }}
-      >
-        Recomendaciones
-      </h2>
-      <h4 style={{ fontFamily: "Dancing Script" }}>Playa</h4>
-      <p>
-        A setecientos metros de la posada podemos disfrutar de amplias playas caracterizadas
-        por su ambiente familiar, balnearios con todos los servicios y una zona
-        de bajada náutica.
-      </p>
-      <h4 style={{ fontFamily: "Dancing Script" }}>Pinar</h4>
-      <p>
-        Estamos dentro de un hermoso Pinar ideal para hacer caminatas, runnig y
-        descubrir varias especies de aves y animales autóctonos.
-      </p>
-      <h4 style={{ fontFamily: "Dancing Script" }}>Terminal de Micros</h4>
-      <p>
-        A ocho cuadras se encuentra nuestra plaza y frente a ella está ubicada
-        la terminal de micros que recibe a todas las empresas de transporte que
-        recorren todo el corredor atlántico bonaerense.
-      </p>
-      <h4 style={{ fontFamily: "Dancing Script" }}>Centro comercial</h4>
-      <p>
-        Estamos ubicados a diez cuadras del centro comercial de La lucila que
-        cuenta con supermercados, restaurantes, bares, confiterías y locales
-        comerciales de todos los rubros.
-      </p>
-      <h4 style={{ fontFamily: "Dancing Script" }}>Muelle de pescadores</h4>
-      <p>
-        A diez cuadras se encuentra el muelle de pescadores para los amantes de
-        la pesca . Desde 1954 es uno de los más antiguos con 100 mts de largo y
-        su estructura de madera se convierte en un atractivo para visitar.
-      </p>
-      <h4 style={{ fontFamily: "Dancing Script" }}>
-        Alquiler de caballos y bicicletas
-      </h4>
-      <p>
-        Muy cerquita de la posada podés encontrar varios puntos de alquiler de
-        caballos donde se puede disfrutar de la experiencia de la experiencia de
-        una cabalgata nocturna o de amanecer.
-      </p>
-      <p>También se pueden encontrar lugares de alquiler de bicicletas.</p>
-      <h4 style={{ fontFamily: "Dancing Script" }}>Lugares históricos</h4>
-      <p>
-        En la zona podés descubrir una construcción antigua que los pobladores
-        llaman "el castillo " propiedad de la familia Duhau que en 1934
-        construyó una lujosa casa frente al mar.
-      </p>
-      <p>
-        También en la localidad vecina de Costa azul podemos encontrar los
-        restos de una embarcación llamada "mar del sur" que en 1924 encalló y
-        quedan como testigo los restos calcinados de su caldera que se podrán
-        ver en baja mar. El Mar del sur es una de las tantas embarcaciones que
-        en esa época quedaron encalladas a lo largo de la
-        costa bonaerense.
-      </p>
-      
-      <iframe
-        src="https://www.google.com/maps/d/u/2/embed?mid=1ZkXcaDvb_3PGNdxOQnkeDcUTe334wDc&ehbc=2E312F"
-        loading="lazy"
-        className="embed-responsive-item rounded"
-        height="500px"
-        width="100%"
-        overflow="visible"
-      />
-      <FloatingWhatsApp
-        phoneNumber="5491156536531"
-        accountName="Posada Siguiendo la luna"
-        avatar={logo}
-        statusMessage=""
-        chatMessage="Hola 👋🏽 ¿En que podemos ayudarte?"
-        placeholder="Escriba su mensaje"
-        darkMode="true"
-        allowClickAway="true"
-        allowEsc="true"
-      />
-    </Container>
-  );
-};
+import React from 'react';
+import { Seo } from '../Components/Seo.jsx';
 
-export default Recomendations;
+export default function Recomendations() {
+  const recommendations = [
+    {
+      category: "Paseos y Naturaleza",
+      items: [
+        {
+          title: "El Pinar",
+          desc: "Un bosque increíble ideal para caminatas matutinas, mates por la tarde o simplemente disfrutar del aire puro y el canto de los pájaros.",
+          icon: "🌲"
+        },
+        {
+          title: "Muelle de La Lucila",
+          desc: "El clásico muelle de madera. Excelente punto panorámico para sacar fotos al amanecer o probar suerte con la pesca.",
+          icon: "🎣"
+        }
+      ]
+    },
+    {
+      category: "Gastronomía Local",
+      items: [
+        {
+          title: "Mariscos y Pescados",
+          desc: "El centro de La Lucila ofrece excelentes marisquerías. Te recomendamos probar las rabas o la pesca del día en los restós frente al mar.",
+          icon: "🍤"
+        },
+        {
+          title: "Opciones Inclusivas",
+          desc: "Muchos de los locales del centro y Costa del Este (a pocos minutos) ya cuentan con excelentes menúes vegetarianos y sin TACC.",
+          icon: "🥗"
+        }
+      ]
+    },
+    {
+      category: "Datos Útiles",
+      items: [
+        {
+          title: "Supermercados",
+          desc: "Tenés proveedurías a pocas cuadras de la posada para abastecer la kitchinette de tu habitación sin necesidad de usar el auto.",
+          icon: "🛒"
+        },
+        {
+          title: "Movilidad",
+          desc: "El barrio es súper tranquilo y seguro para moverse en bicicleta o caminando a cualquier hora del día.",
+          icon: "🚲"
+        }
+      ]
+    }
+  ];
+
+  return (
+    <main className="min-h-screen bg-neutral-50 pb-20">
+      <Seo 
+        title="Recomendaciones" 
+        description="Descubrí todo lo que podés hacer durante tu estadía en La Lucila del Mar." 
+      />
+
+      {/* Cabecera */}
+      <section className="bg-emerald-900 text-white py-20 px-4 text-center">
+        <h1 className="text-4xl md:text-5xl font-serif font-bold mb-4">Recomendaciones</h1>
+        <p className="text-emerald-100 max-w-2xl mx-auto font-light text-lg">
+          Te dejamos nuestros lugares favoritos y tips para que le saques el máximo provecho a tu estadía en La Lucila del Mar.
+        </p>
+      </section>
+
+      {/* Grilla de Recomendaciones */}
+      <section className="max-w-7xl mx-auto px-4 py-16 space-y-16">
+        {recommendations.map((group, index) => (
+          <div key={index}>
+            <h2 className="text-2xl font-serif font-bold text-gray-900 mb-8 flex items-center gap-3">
+              <span className="w-8 h-1 bg-emerald-500 rounded-full"></span>
+              {group.category}
+            </h2>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {group.items.map((item, idx) => (
+                <div key={idx} className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex gap-4 hover:shadow-md transition-shadow">
+                  <div className="text-4xl flex-shrink-0">{item.icon}</div>
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-800 mb-2">{item.title}</h3>
+                    <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+
+    </main>
+  );
+}
