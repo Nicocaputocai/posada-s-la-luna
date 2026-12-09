@@ -20,9 +20,9 @@ const HabitacionQuintuple = () => {
     "2.jpeg",
     "3.jpeg",
     "4.jpeg",
-    "5.JPG",
-    "6.JPG",
-    "7.JPG",
+    "5.jpeg",
+    "6.jpeg",
+    "7.jpeg",
   ].map((number) => `/img/hab-5/${number}`);
 
   const [indiceInicio, setIndiceInicio] = useState(0);
