@@ -1,75 +1,76 @@
-
 import { Nav, Navbar, Container, NavDropdown } from "react-bootstrap";
 import styles from "./Header.module.css";
-// import Button from '../Button'
+
 const Header = () => {
   return (
-    <header>
+    <header className={styles.headerWrapper}>
       <Navbar
         collapseOnSelect
         expand="lg"
-        // bg="light"
         variant="dark"
-        style={{ backgroundColor: "#320021" }}
+        className={styles.navbarCustom}
       >
-        <Container >
-          <Navbar.Brand href="/" className="logos" >
+        <Container>
+          <Navbar.Brand href="/" className={styles.brandBox}>
             <img
               src="/logo3.jpg"
-              alt="logo"
-              width="100"
-              height="80"
-              style={{ borderRadius: "50%",margin:"auto", display: "block" }}
+              alt="Logo Posada Siguiendo la Luna"
+              className={styles.logoImg}
             />
-            <h1 className={styles.title}>  Siguiendo la Luna</h1>
+            <span className={styles.title}>Siguiendo la Luna</span>
           </Navbar.Brand>
+
           <Navbar.Toggle aria-controls="responsive-navbar-nav" />
+
           <Navbar.Collapse id="responsive-navbar-nav">
-            <Nav className="me-auto" >
+            <Nav className={`mx-auto ${styles.navLinks}`}>
               <NavDropdown title="Habitaciones" id="navbarScrollingDropdown">
-                <NavDropdown.Item href="/base-doble">
-                  Dobles
-                </NavDropdown.Item>
-                <NavDropdown.Item href="/base-triple">
-                  Triples
-                </NavDropdown.Item>
+                <NavDropdown.Item href="/base-doble">Dobles</NavDropdown.Item>
+                <NavDropdown.Item href="/base-triple">Triples</NavDropdown.Item>
                 <NavDropdown.Item href="/base-cuadruple">
                   Cuádruples
                 </NavDropdown.Item>
+                <NavDropdown.Item href="/base-quintuple">
+                  Quíntuples
+                </NavDropdown.Item>
               </NavDropdown>
-              <Nav.Link href="/complejo" >
-                Complejo
-              </Nav.Link>
-              <Nav.Link href="/recomendaciones" >
-                Recomendaciones
-              </Nav.Link>
-              <Nav.Link href="/nosotros" >
-                Nosotros
-              </Nav.Link>
-              {/* <Nav.Link href="/contact" >
-                Contacto
-              </Nav.Link> */}
-            </Nav>
-            <Nav>
-              <Nav.Link
-                href="https://www.instagram.com/slaluna.lucila/"
-                target="_blank"
-              >
-                <i
-                  class="fab fa-instagram fa-2x"
-                 
-                ></i>
-              </Nav.Link>
 
-              <Nav.Link
-                href="https://www.facebook.com/Posada-de-mar-siguiendo-la-luna-1416900111952653"
+              <Nav.Link href="/complejo">Complejo</Nav.Link>
+              <Nav.Link href="/recomendaciones">Recomendaciones</Nav.Link>
+              <Nav.Link href="/nosotros">Nosotros</Nav.Link>
+            </Nav>
+
+            <Nav className="align-items-center gap-2">
+              <div className="d-flex align-items-center gap-2">
+                <Nav.Link
+                  href="https://www.instagram.com/slaluna.lucila/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Instagram"
+                  className={styles.socialLink}
+                >
+                  <i className="fab fa-instagram fa-lg"></i>
+                </Nav.Link>
+
+                <Nav.Link
+                  href="https://www.facebook.com/Posada-de-mar-siguiendo-la-luna-1416900111952653"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Facebook"
+                  className={styles.socialLink}
+                >
+                  <i className="fab fa-facebook fa-lg"></i>
+                </Nav.Link>
+              </div>
+
+              <a
+                href="https://wa.me/5491156536531?text=Hola!%20Quisiera%20consultar%20disponibilidad%20en%20la%20posada"
                 target="_blank"
+                rel="noreferrer"
+                className={styles.ctaHeaderBtn}
               >
-                <i
-                  class="fab fa-facebook fa-2x"
-                  
-                ></i>
-              </Nav.Link>
+                Consultar
+              </a>
             </Nav>
           </Navbar.Collapse>
         </Container>
@@ -77,4 +78,5 @@ const Header = () => {
     </header>
   );
 };
+
 export default Header;

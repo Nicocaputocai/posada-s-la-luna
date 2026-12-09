@@ -6,6 +6,7 @@ import Home from './Pages/Home';
 import Bedrooms2 from './Pages/Bedrooms-2.jsx';
 import Bedrooms3 from './Pages/Bedrooms-3';
 import Bedrooms4 from './Pages/Bedrooms-4';
+import Bedrooms5 from './Pages/Bedrooms-5';
 import Complex from './Pages/Complex';
 import About from './Pages/About';
 // import Contact from './Pages/Contact';
@@ -31,7 +32,9 @@ function App() {
             <Route path="/base-cuadruple">
               <Bedrooms4 />
             </Route>
-  
+              <Route path="/base-quintuple">
+              <Bedrooms5 />
+            </Route>
             <Route path="/complejo" exact>
               <Complex />
             </Route>

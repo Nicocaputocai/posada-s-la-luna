@@ -2,3 +2,8 @@
     text-align: center;
     font-size: 3rem;
 }
+/* Asegura que el botón de WhatsApp nunca quede tapado por el footer ni recortado */
+.floating-whatsapp-button,
+[class*="floatingWhatsapp"] {
+  z-index: 9999 !important;
+}
