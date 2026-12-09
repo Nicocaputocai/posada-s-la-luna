@@ -1,0 +1,93 @@
+.mainTitle {
+  font-family: "Dancing Script", cursive;
+  font-size: 2.7rem;
+  color: #4a1525;
+  margin-bottom: 0.25rem;
+}
+
+.mainSubtitle {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #666;
+  font-size: 1.02rem;
+}
+
+.photoFrame {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(74, 21, 37, 0.14);
+  border: 4px solid #ffffff;
+}
+
+.familyImg {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.storyBox {
+  padding: 0.5rem 1rem;
+}
+
+.sectionHeading {
+  font-family: "Dancing Script", cursive;
+  font-size: 2rem;
+  color: #4a1525;
+  margin-bottom: 0.85rem;
+}
+
+.softCard {
+  background-color: #faf6f7;
+  border: 1px solid #ede4e7;
+  border-radius: 12px;
+  padding: 1.6rem;
+  height: 100%;
+}
+
+.valuesCard {
+  background-color: #f6eff1;
+  border-color: #e3d3d8;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.75rem;
+}
+
+.cardIcon {
+  color: #4a1525;
+  font-size: 1.2rem;
+}
+
+.cardTitle {
+  font-family: "Dancing Script", cursive;
+  font-size: 1.85rem;
+  color: #4a1525;
+  margin: 0;
+}
+
+.bodyText {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #333;
+  font-size: 0.98rem;
+  line-height: 1.68;
+}
+
+.valueItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.valueDot {
+  color: #4a1525;
+  font-weight: bold;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.valueName {
+  color: #4a1525;
+}

@@ -1,0 +1,96 @@
+.mainTitle {
+  font-family: "Dancing Script", cursive;
+  font-size: 2.7rem;
+  color: #4a1525;
+  margin-bottom: 0.25rem;
+}
+
+.mainSubtitle {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #666;
+  font-size: 1.02rem;
+}
+
+.recCard {
+  background-color: #faf6f7;
+  border: 1px solid #ede4e7;
+  border-radius: 12px;
+  padding: 1.5rem;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(74, 21, 37, 0.09);
+}
+
+.historicCard {
+  background-color: #f6eff1;
+  border-color: #e3d3d8;
+}
+
+.recHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.recTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.recIcon {
+  color: #4a1525;
+  font-size: 1.2rem;
+}
+
+.recTitle {
+  font-family: "Dancing Script", cursive;
+  font-size: 1.75rem;
+  color: #4a1525;
+  margin: 0;
+}
+
+.distanceBadge {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6b2137;
+  background-color: #ffffff;
+  border: 1px solid #e2d2d7;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.recText {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #333;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.mapTitle {
+  font-family: "Dancing Script", cursive;
+  font-size: 2rem;
+  color: #4a1525;
+  margin-bottom: 0.2rem;
+}
+
+.mapSubtitle {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.mapWrapper {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e6dce0;
+}

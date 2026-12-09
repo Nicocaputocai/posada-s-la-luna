@@ -1,0 +1,165 @@
+.verticalCarousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 1050px;
+  margin: 0 auto 0.75rem auto;
+}
+
+.slidesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.slideCard {
+  position: relative;
+  aspect-ratio: 3 / 4; /* Proporción vertical ideal para fotos de celular */
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  background-color: #f4eff1;
+}
+
+.slideCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-orientation: from-image;
+  transition: transform 0.35s ease;
+}
+
+.slideCard:hover img {
+  transform: scale(1.04);
+}
+
+.zoomHint {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(74, 21, 37, 0.85);
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  font-family: system-ui, sans-serif;
+}
+
+.slideCard:hover .zoomHint {
+  opacity: 1;
+}
+
+.navBtn {
+  position: absolute;
+  z-index: 5;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #4a1525;
+  font-size: 1.8rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navBtn:hover {
+  background-color: #4a1525;
+  color: #fff;
+  transform: scale(1.08);
+}
+
+.prevBtn {
+  left: -16px;
+}
+
+.nextBtn {
+  right: -16px;
+}
+
+.counterText {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+.closeModalBtn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+
+/* Tablet: muestra 2 fotos verticales */
+@media (max-width: 992px) {
+  .slidesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hideOnTablet {
+    display: none;
+  }
+}
+
+/* Celular: muestra 1 foto vertical grande */
+@media (max-width: 576px) {
+  .slidesGrid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+  .hideOnMobile {
+    display: none;
+  }
+  .prevBtn {
+    left: 6px;
+  }
+  .nextBtn {
+    right: 6px;
+  }
+}
+.serviciosWrapper {
+  max-width: 1050px;
+  margin: 2.5rem auto 1rem auto;
+  padding: 1.5rem 1rem;
+}
+
+.iconoServicio {
+  font-size: 1.8rem;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.listaTabla {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.listaTabla li {
+  padding: 0.65rem 0.5rem;
+
+  color: #333;
+  font-size: 0.98rem;
+}
+
+.listaTabla li:last-child {
+  border-bottom: none;
+}
